@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Paper Writing"
+  short_description: "Draft research papers from notes, results, and sources"
+  default_prompt: "Use $academic-paper-writing to draft my manuscript from the supplied materials and flag any gaps in the evidence separately."
